@@ -1,0 +1,152 @@
+/* ================================
+   ESTILOS GENERALES
+================================ */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Fuente moderna y legible */
+  background-color: #f8f9fa; /* Fondo claro */
+  color: #333; /* Texto gris oscuro */
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600; /* Títulos más destacados */
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  font-size: 1rem;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  letter-spacing: 1px; /* Espaciado entre letras */
+}
+
+.navbar .nav-link {
+  transition: color 0.3s ease, background-color 0.3s ease; /* Efecto hover suave */
+}
+
+.navbar .nav-link:hover {
+  color: #198754; /* Verde Bootstrap */
+}
+
+.navbar .nav-link.active {
+  color: #198754 !important;
+  font-weight: 600;
+}
+
+/* ================================
+   FORMULARIOS
+================================ */
+form .form-control:focus,
+form .form-select:focus {
+  border-color: #198754; /* Verde Bootstrap */
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25); /* Resaltado verde */
+}
+
+form .invalid-feedback {
+  font-size: 0.9rem;
+  color: #dc3545; /* Rojo Bootstrap para errores */
+}
+
+form .btn-lg {
+  font-size: 1.1rem;
+  padding: 12px;
+}
+
+/* ================================
+   CONTACTOS (Cards)
+================================ */
+.contacto-card {
+  border: none; /* Quitar borde estándar */
+  border-radius: 15px; /* Bordes redondeados */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animación al pasar el mouse */
+}
+
+.contacto-card:hover {
+  transform: translateY(-5px); /* Efecto de elevación */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Más sombra */
+}
+
+.contacto-card h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.contacto-card p {
+  margin: 6px 0;
+}
+
+/* ================================
+   ICONOS EN CONTACTOS
+================================ */
+.bi-person-fill, 
+.bi-person-circle {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.bi-person-fill:hover,
+.bi-person-circle:hover {
+  transform: scale(1.1); /* Aumenta tamaño al pasar el mouse */
+  color: #198754; /* Verde */
+}
+
+/* Icono de correo */
+.bi-envelope-fill {
+  margin-right: 5px;
+}
+
+/* ================================
+   MODAL DE CONFIRMACIÓN
+================================ */
+.modal-content {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.modal-header {
+  border-bottom: none;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+/* ================================
+   BARRA DE BÚSQUEDA (Estilo Google)
+================================ */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  width: 180px;
+  padding: 8px 40px 8px 15px; /* Espacio para el ícono a la derecha */
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 5px rgba(0, 150, 136, 0.4);
+  border-color: #009688;
+}
+
+.search-box button {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.search-box button:hover {
+  color: #009688;
+}
